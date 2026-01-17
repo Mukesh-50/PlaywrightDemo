@@ -8,7 +8,8 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@playwright/test": "^1.41.2",
+    "@cucumber/cucumber": "^12.2.0",
+    "@playwright/test": "^1.52.0",
     "@types/node": "^20.8.2",
     "allure-playwright": "^2.9.2"
   }
